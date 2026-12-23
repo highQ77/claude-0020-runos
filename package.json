@@ -1,0 +1,18 @@
+{
+  "name": "runos",
+  "version": "0.1.0",
+  "description": "用 Bun 打造的終端機桌面環境",
+  "type": "module",
+  "scripts": {
+    "start": "bun runos.ts",
+    "build": "bun build.ts local",
+    "build:all": "bun build.ts local",
+    "build:linux": "bun build.ts linux",
+    "build:mac": "bun build.ts mac",
+    "build:dist": "bun build.ts",
+    "build:windows": "bun build.ts windows"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.5.0"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "runterm",
+  "version": "0.1.0",
+  "description": "終端機與腳本管理",
+  "type": "module",
+  "scripts": {
+    "start": "bun term.ts"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "runcode",
+  "version": "0.1.0",
+  "description": "程式編輯器",
+  "type": "module",
+  "scripts": {
+    "start": "bun editor.ts"
+  }
+}

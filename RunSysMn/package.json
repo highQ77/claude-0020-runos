@@ -1,0 +1,9 @@
+{
+  "name": "runsysmn",
+  "version": "0.1.0",
+  "description": "系統監視器",
+  "type": "module",
+  "scripts": {
+    "start": "bun sysmon.ts"
+  }
+}

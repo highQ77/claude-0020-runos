@@ -1,0 +1,9 @@
+{
+  "name": "runfm",
+  "version": "0.1.0",
+  "description": "檔案管理器",
+  "type": "module",
+  "scripts": {
+    "start": "bun fm.ts"
+  }
+}

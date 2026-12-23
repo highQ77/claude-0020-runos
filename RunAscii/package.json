@@ -1,0 +1,9 @@
+{
+  "name": "runascii",
+  "version": "0.1.0",
+  "description": "字元畫產生器",
+  "type": "module",
+  "scripts": {
+    "start": "bun ascii.ts"
+  }
+}

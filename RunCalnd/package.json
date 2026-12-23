@@ -1,0 +1,9 @@
+{
+  "name": "runcalnd",
+  "version": "0.1.0",
+  "description": "日曆與世界時鐘",
+  "type": "module",
+  "scripts": {
+    "start": "bun calendar.ts"
+  }
+}
